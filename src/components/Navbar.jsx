@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Cpu, Moon, Sun } from 'lucide-react';
-import jsnnLogo from '../../public/image/jsnn.jpg';
+import jsnnLogo from '../../image/jsnn.jpg';
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);

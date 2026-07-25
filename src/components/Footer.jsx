@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Cpu, Facebook, Twitter, Linkedin, Instagram, Github, Mail, Phone, MapPin } from 'lucide-react';
-import jsnnLogo from '../../public/image/jsnn.jpg';
+import jsnnLogo from '../../image/jsnn.jpg';
 
 const Footer = () => {
   const quickLinks = [
