@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Cpu, Facebook, Twitter, Linkedin, Instagram, Github, Mail, Phone, MapPin } from 'lucide-react';
+import jsnnLogo from '../../public/image/jsnn.jpg';
 
 const Footer = () => {
   const quickLinks = [
@@ -56,7 +57,7 @@ const Footer = () => {
                 className="w-10 h-10 rounded-lg gradient-bg flex items-center justify-center"
               >
                 <Cpu className="w-6 h-6 text-white" />
-                <img src="./../../image/jsnn.jpg" alt="JSNN Logo" className="h-10 w-10 " />
+                <img src={jsnnLogo} alt="JSNN Logo" className="h-10 w-10 " />
               </motion.div>
               <span className="text-xl font-bold gradient-text">JSNN</span>
             </Link>
